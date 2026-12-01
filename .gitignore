@@ -1,6 +1,8 @@
 .env
 .env.*
-/photos/
+/photos/*
+!/photos/P001-bw.jpg
+!/photos/P001-color.jpg
 /run.log
 /results/
 /mock-results/
