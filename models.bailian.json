@@ -1,0 +1,14 @@
+[
+    {
+        "base_url":  "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "key_env":  "DASHSCOPE_API_KEY",
+        "name":  "qwen4-max",
+        "model":  "qwen4-max"
+    },
+    {
+        "base_url":  "https://dashscope.aliyuncs.com/compatible-mode/v1",
+        "key_env":  "DASHSCOPE_API_KEY",
+        "name":  "qwen3.7-plus",
+        "model":  "qwen3.7-plus"
+    }
+]

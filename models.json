@@ -1,0 +1,50 @@
+[
+  {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "key_env": "DASHSCOPE_API_KEY",
+    "name": "qwen4-max",
+    "model": "qwen4-max"
+  },
+  {
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "key_env": "DASHSCOPE_API_KEY",
+    "name": "qwen3.7-plus",
+    "model": "qwen3.7-plus"
+  },
+  {
+    "name": "qwen3-vl-plus",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen3-vl-plus",
+    "key_env": "DASHSCOPE_API_KEY"
+  },
+  {
+    "name": "qwen3.8-max",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen3.8-max",
+    "key_env": "DASHSCOPE_API_KEY"
+  },
+  {
+    "name": "qwen3.8-flash",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen3.8-flash",
+    "key_env": "DASHSCOPE_API_KEY"
+  },
+  {
+    "name": "qwen3.8-27b",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen3.8-27b",
+    "key_env": "DASHSCOPE_API_KEY"
+  },
+  {
+    "name": "qwen3.5-35b-a3b",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "qwen3.5-35b-a3b",
+    "key_env": "DASHSCOPE_API_KEY"
+  },
+  {
+    "name": "kimi-k3.1-pro",
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "model": "kimi-k3.1-pro",
+    "key_env": "DASHSCOPE_API_KEY"
+  }
+]
